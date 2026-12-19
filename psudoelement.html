@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p::first-line{
+            color: red;
+        }
+        p::first-letter{
+            color: blue;
+        }
+        p::selection{
+            background-color: blueviolet;
+            color: brown;
+        }
+p::after{
+    content:"first";
+}
+p::before{
+    content: "last";
+}
+/* ISme last letter or last line nahi hota */
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati a architecto vitae, voluptates rem eaque perspiciatis quibusdam blanditiis. Quia, vero!</p>
+
+</body>
+</html>
